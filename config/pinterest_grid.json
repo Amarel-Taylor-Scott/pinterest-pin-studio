@@ -1,0 +1,21 @@
+{
+  "schema_id": "teleion.oss.pinterest_pin_studio_grid.v1",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "title_font_size": 54,
+    "body_font_size": 34,
+    "max_title_lines": 5,
+    "body_floor_y": 1340
+  },
+  "scheduling": {
+    "min_minutes_between_pins_same_board": 180,
+    "min_minutes_between_pins_same_url": 1440,
+    "max_pins_per_account_per_day": 8,
+    "default_start_hour_utc": 13,
+    "stagger_step_minutes": 47
+  },
+  "dedupe": {
+    "max_trigram_jaccard": 0.65
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "pins": [
+    {
+      "pin_id": "pin_001",
+      "account_slug": "creator_ai_01",
+      "board": "AI Prompt Workflows",
+      "title": "15 Link-Free Engagement Hooks for AI Community Builders",
+      "description": "Use contrarian hooks, real metrics, and active thread replies to double organic group discussion without spam.",
+      "destination_url": "https://luxeprompting.com/guides/hooks",
+      "keywords": [
+        "ai prompts",
+        "community growth",
+        "prompt templates"
+      ],
+      "cta": "Save for later & grab the full prompt checklist"
+    },
+    {
+      "pin_id": "pin_002",
+      "account_slug": "creator_ai_01",
+      "board": "AI Agent Architecture",
+      "title": "Bronze Silver Gold Knowledge Graph for Multi-Agent Teams",
+      "description": "Turn scattered chats, logs, and Drive documents into a fast, searchable Edge RAG Org-Brain.",
+      "destination_url": "https://teleionlabs.com/architecture",
+      "keywords": [
+        "org brain",
+        "rag architecture",
+        "ai agents"
+      ],
+      "cta": "Explore the open Medallion blueprint"
+    },
+    {
+      "pin_id": "pin_003",
+      "account_slug": "creator_ai_01",
+      "board": "AI Prompt Workflows",
+      "title": "15 Link-Free Engagement Hooks for AI Community Builders!",
+      "description": "Use contrarian hooks, real metrics, and active thread replies to double organic group discussion without spam!",
+      "destination_url": "https://luxeprompting.com/guides/hooks",
+      "keywords": [
+        "ai prompts",
+        "community growth"
+      ],
+      "cta": "Save for later"
+    }
+  ]
+}
