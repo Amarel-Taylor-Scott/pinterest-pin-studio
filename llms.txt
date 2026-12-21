@@ -1,0 +1,22 @@
+# pinterest-pin-studio (MIT Pure-Stdlib Pin Deduplicator, Scheduler & SVG Renderer)
+
+> Deterministic, zero-dependency Python batch planner for Pinterest Idea Pins: character-trigram Jaccard anti-duplicate filtering, multi-board/multi-URL/daily human-paced cooldown scheduling, `draft_only` bulk CSV export, and `1000x1500` (`2:3`) vertical SVG card rendering with footer-collision protection.
+
+## Key Artifacts
+- [README.md](README.md): Features, quickstart commands, and `0-100` copy distinctiveness signal overview.
+- [SKILL.md](SKILL.md): Agent skill workflow, CLI flags, and `0-100` analog distinctiveness & priority calibration table.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): N-gram Jaccard similarity, W3C SVG 1.1, RFC 4180 CSV, and clean-room MIT notice.
+- [LICENSE](LICENSE): MIT License.
+
+## Quickstart
+- Generate deduplicated CSV + `1000x1500` SVG cards: `python3 -m pin_studio.cli --input examples/sample_pins.json --grid config/pinterest_grid.json --out-dir /tmp/pin_demo`
+- Run offline unit tests: `python3 -m unittest discover -s tests -v`
+
+## Continuous 0-100 Analog Signal Model
+- Converts character-trigram Jaccard similarity (`0.0 - 1.0`) into continuous `0-100` copy distinctiveness (`(1.0 - similarity) * 100`), quarantining near-duplicate variants above `max_trigram_jaccard` while spacing high-signal variants across board, URL, and daily account cooldown windows.
+
+## Ecosystem & Hosted Org Brain
+- [Open-Core Analog Org Brain Generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Self-hosted `0-100` analog epistemic memory engine and MCP server.
+- [Live Browser Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Interactive zero-upload browser tools and calibration labs.
+- [Policy Contradiction Shield](https://teleionlabs.com/grader): Free zero-login contradiction and epistemic contention grader.
+- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Hosted multi-agent memory vaults and team plans.
